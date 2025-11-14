@@ -26,6 +26,7 @@ public class ToolConstraintViolationTest extends McpServerTest {
 
     @RegisterExtension
     static final QuarkusUnitTest config = defaultConfig()
+            .overrideConfigKey("quarkus.default-locale", "en")
             .withApplicationRoot(
                     root -> root.addClasses(MyTools.class));
 
